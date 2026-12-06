@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<!-- IMS458 Assignment 1 - Personal Website - Muhammad Zamzam Bin Alias -->
+<html lang="en">
+<head>
+  <!-- meta tags: tell the browser the character set, page size and what the page is about -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal website of Muhammad Zamzam Bin Alias - Portfolio">
+  <meta name="author" content="Muhammad Zamzam Bin Alias">
+  <meta name="keywords" content="portfolio, biography, UiTM, information management, data operations, Excel, SQL">
+  <meta name="theme-color" content="#9caf88">
+  <title>Portfolio - Zamzam Alias</title>
+    <!-- link to the external CSS file -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- skip link: lets keyboard users jump straight to the content -->
+<a class="skip-link" href="#content">Skip to main content</a>
+
+<div id="wrapper">
+
+  <!-- ===== HEADER: banner image ===== -->
+  <header id="top">
+    <img src="images/header.jpg" width="1400" height="300" alt="Banner with the name Muhammad Zamzam Bin Alias - My Personal Portfolio Website">
+  </header>
+
+  <!-- ===== NAVIGATION: same links on every page + announcement ===== -->
+  <nav aria-label="Main menu">
+    <p class="announcement">Welcome to my website! Please take a look around.</p>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="portfolio.html" class="current" aria-current="page">Portfolio</a></li>
+      <li><a href="interests.html">Interests &amp; Media</a></li>
+      <li><a href="aboutme.html">About Me</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main id="content">
+    <h1>My Portfolio</h1>
+    <p>Click on a small picture to see the full-size image.</p>
+
+    <!-- each project has a thumbnail (small image) that links to the big image -->
+    <div class="project-grid">
+      <article class="project">
+        <a href="images/project1.jpg"><img src="images/project1_thumb.jpg" alt="Thumbnail of my operational data dashboard project"></a>
+        <h2>Data Automation &amp; Dashboards</h2>
+        <p>Excel, Power Query and SQL</p>
+      </article>
+
+      <article class="project">
+        <a href="images/project2.jpg"><img src="images/project2_thumb.jpg" alt="Thumbnail of my medical clinic database project"></a>
+        <h2>Medical Clinic System</h2>
+        <p>Microsoft Access and SQL (UiTM IMC411)</p>
+      </article>
+
+      <article class="project">
+        <a href="images/project3.jpg"><img src="images/project3_thumb.jpg" alt="Thumbnail of this personal website project"></a>
+        <h2>This Personal Website</h2>
+        <p>HTML5 and CSS3 (IMS458)</p>
+      </article>
+    </div>
+
+    <div class="clear"></div>
+
+    <section>
+    <h2>Project Details</h2>
+
+    <h3>Operational Data Automation &amp; Dashboarding</h3>
+    <ul>
+      <li>Built automated dashboards and inventory reports to monitor operational data and business performance.</li>
+      <li>Used Power Query and SQL to clean data and automate reports that had to be repeated regularly.</li>
+    </ul>
+
+    <h3>Medical Clinic Management System (UiTM IMC411)</h3>
+    <ul>
+      <li>Designed the clinic database structure and ERD, then filled the test database with 100 sample patient and staff records.</li>
+      <li>Wrote 15 SQL queries to find records and track operational numbers.</li>
+      <li>Created easy-to-use forms and management reports, with basic database security.</li>
+    </ul>
+
+    <h3>Personal Website (IMS458)</h3>
+    <ul>
+      <li>Built this multi-page website with HTML5 and CSS3, including tables, forms and video.</li>
+    </ul>
+    </section>
+
+    <section>
+    <h2>Tools I Use</h2>
+    <ul class="link-grid">
+      <li>Advanced Microsoft Excel and Power Query</li>
+      <li>SQL</li>
+      <li>Microsoft Access</li>
+      <li>HTML5 and CSS3</li>
+    </ul>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>&copy; 2026 Muhammad Zamzam Bin Alias. All rights reserved.</p>
+    <p>Best viewed using Google Chrome, Firefox or Microsoft Edge at 1366 x 768 resolution.</p>
+    <p>Last updated: 6 December 2026</p>
+    <!-- anchor link: jumps back to the element with id="top" -->
+    <p><a href="#top">Back to top</a></p>
+  </footer>
+
+</div>
+<!-- end of wrapper -->
+
+</body>
+</html>

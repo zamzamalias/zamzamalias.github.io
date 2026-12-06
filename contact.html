@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<!-- IMS458 Assignment 1 - Personal Website - Muhammad Zamzam Bin Alias -->
+<html lang="en">
+<head>
+  <!-- meta tags: tell the browser the character set, page size and what the page is about -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal website of Muhammad Zamzam Bin Alias - Contact">
+  <meta name="author" content="Muhammad Zamzam Bin Alias">
+  <meta name="keywords" content="portfolio, biography, UiTM, information management, data operations, Excel, SQL">
+  <meta name="theme-color" content="#9caf88">
+  <title>Contact - Zamzam Alias</title>
+    <!-- link to the external CSS file -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- skip link: lets keyboard users jump straight to the content -->
+<a class="skip-link" href="#content">Skip to main content</a>
+
+<div id="wrapper">
+
+  <!-- ===== HEADER: banner image ===== -->
+  <header id="top">
+    <img src="images/header.jpg" width="1400" height="300" alt="Banner with the name Muhammad Zamzam Bin Alias - My Personal Portfolio Website">
+  </header>
+
+  <!-- ===== NAVIGATION: same links on every page + announcement ===== -->
+  <nav aria-label="Main menu">
+    <p class="announcement">Welcome to my website! Please take a look around.</p>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="interests.html">Interests &amp; Media</a></li>
+      <li><a href="aboutme.html">About Me</a></li>
+      <li><a href="contact.html" class="current" aria-current="page">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main id="content">
+    <h1>Contact Me</h1>
+    <p>Whether you have a job opportunity, a project idea or feedback on this website, I would love to hear from you.</p>
+
+    <div class="contact-layout">
+
+      <!-- ===== LEFT: feedback form ===== -->
+      <div>
+      <div class="card">
+        <h2>Send Me a Message</h2>
+        <p class="hint">Fields marked <span class="req">*</span> are required. Clicking Send opens your email program with the message filled in.</p>
+
+        <!-- feedback form: opens the visitor's email program when they click Send -->
+        <form action="mailto:zamzamaliaswork98@gmail.com" method="post" enctype="text/plain">
+
+          <fieldset>
+            <legend>1. About You</legend>
+            <div class="field-row">
+              <p><label for="name">Full name <span class="req">*</span></label><br>
+              <input type="text" id="name" name="name" placeholder="e.g. Aisyah Rahman" autocomplete="name" required></p>
+
+              <p><label for="email">Email <span class="req">*</span></label><br>
+              <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required></p>
+            </div>
+            <div class="field-row">
+              <p><label for="phone">Phone <span class="hint">(optional)</span></label><br>
+              <input type="tel" id="phone" name="phone" placeholder="e.g. 012-345 6789" autocomplete="tel"></p>
+
+              <p><label for="org">Organisation <span class="hint">(optional)</span></label><br>
+              <input type="text" id="org" name="organisation" placeholder="Company or university" autocomplete="organization"></p>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>2. Your Enquiry</legend>
+            <p><label for="subject">Subject</label><br>
+            <select id="subject" name="subject">
+              <optgroup label="Work">
+                <option>Job opportunity</option>
+                <option>Internship or part-time work</option>
+                <option>Freelance project</option>
+              </optgroup>
+              <optgroup label="Other">
+                <option>Collaboration</option>
+                <option>Feedback</option>
+                <option>General question</option>
+              </optgroup>
+            </select></p>
+
+            <div class="field-row">
+              <p>Preferred reply method<br>
+              <span class="choices">
+                <label for="reply-email"><input type="radio" id="reply-email" name="reply" value="email" checked>Email</label>
+                <label for="reply-phone"><input type="radio" id="reply-phone" name="reply" value="phone">Phone call</label>
+              </span></p>
+
+              <p><label for="replydate">Reply by <span class="hint">(optional)</span></label><br>
+              <input type="date" id="replydate" name="reply_by"></p>
+            </div>
+
+            <p><label for="message">Message <span class="req">*</span></label><br>
+            <textarea id="message" name="message" rows="5" maxlength="600" placeholder="Tell me a little about what you have in mind..." required></textarea></p>
+          </fieldset>
+
+          <fieldset>
+            <legend>3. About This Website</legend>
+            <p>How do you like my website?<br>
+            <span class="choices">
+              <label for="excellent"><input type="radio" id="excellent" name="rating" value="excellent">Excellent</label>
+              <label for="good"><input type="radio" id="good" name="rating" value="good" checked>Good</label>
+              <label for="ok"><input type="radio" id="ok" name="rating" value="average">Average</label>
+            </span></p>
+
+            <p><label for="favourite">Which page did you like best?</label><br>
+            <select id="favourite" name="favourite_page">
+              <option>Home</option>
+              <option>Education</option>
+              <option>Portfolio</option>
+              <option>Interests &amp; Media</option>
+              <option>About Me</option>
+            </select></p>
+
+            <p class="check"><input type="checkbox" id="updates" name="updates"><label for="updates">Send me updates when the website changes</label></p>
+            <p class="check"><input type="checkbox" id="agree" name="agree" required><label for="agree">I agree that my details may be used to reply to me <span class="req">*</span></label></p>
+          </fieldset>
+
+          <p class="actions"><input type="submit" value="Send Message"> <input type="reset" value="Reset Form"></p>
+        </form>
+      </div>
+      </div>
+
+      <!-- ===== RIGHT: two separate cards ===== -->
+      <div class="side">
+
+        <section class="card" aria-labelledby="other-ways">
+          <h2 id="other-ways">Other Ways to Reach Me</h2>
+          <ul class="contact-list">
+            <li><strong>Email</strong><a href="mailto:zamzamaliaswork98@gmail.com">zamzamaliaswork98@gmail.com</a></li>
+            <li><strong>Location</strong>Kuala Lumpur, Malaysia</li>
+            <li><strong>Looking for</strong>A data operations role in reporting, automation and information systems</li>
+            <li><strong>Learn more</strong><a href="education.html">Education &amp; experience</a> &middot; <a href="portfolio.html">Portfolio</a></li>
+          </ul>
+        </section>
+
+        <section class="card" aria-labelledby="search-google">
+          <h2 id="search-google">Search Google</h2>
+          <p class="hint">Opens Google results in a new tab.</p>
+          <form action="https://www.google.com/search" method="get" target="_blank" class="search-form" role="search">
+            <input type="search" id="q" name="q" placeholder="Search..." aria-label="Search Google">
+            <input type="submit" value="Search">
+          </form>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>&copy; 2026 Muhammad Zamzam Bin Alias. All rights reserved.</p>
+    <p>Best viewed using Google Chrome, Firefox or Microsoft Edge at 1366 x 768 resolution.</p>
+    <p>Last updated: 6 December 2026</p>
+    <!-- anchor link: jumps back to the element with id="top" -->
+    <p><a href="#top">Back to top</a></p>
+  </footer>
+
+</div>
+<!-- end of wrapper -->
+
+</body>
+</html>

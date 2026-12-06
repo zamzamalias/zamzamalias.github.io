@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<!-- IMS458 Assignment 1 - Personal Website - Muhammad Zamzam Bin Alias -->
+<html lang="en">
+<head>
+  <!-- meta tags: tell the browser the character set, page size and what the page is about -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal website of Muhammad Zamzam Bin Alias - Education">
+  <meta name="author" content="Muhammad Zamzam Bin Alias">
+  <meta name="keywords" content="portfolio, biography, UiTM, information management, data operations, Excel, SQL">
+  <meta name="theme-color" content="#9caf88">
+  <title>Education - Zamzam Alias</title>
+    <!-- link to the external CSS file -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- skip link: lets keyboard users jump straight to the content -->
+<a class="skip-link" href="#content">Skip to main content</a>
+
+<div id="wrapper">
+
+  <!-- ===== HEADER: banner image ===== -->
+  <header id="top">
+    <img src="images/header.jpg" width="1400" height="300" alt="Banner with the name Muhammad Zamzam Bin Alias - My Personal Portfolio Website">
+  </header>
+
+  <!-- ===== NAVIGATION: same links on every page + announcement ===== -->
+  <nav aria-label="Main menu">
+    <p class="announcement">Welcome to my website! Please take a look around.</p>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="education.html" class="current" aria-current="page">Education</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="interests.html">Interests &amp; Media</a></li>
+      <li><a href="aboutme.html">About Me</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main id="content">
+    <h1>Education &amp; Experience</h1>
+    <!-- anchor links: jump to a part of this same page using the id of each heading -->
+    <p class="jump">Jump to:
+      <a href="#education">Education</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#certs">Certifications</a>
+    </p>
+
+    <section>
+    <h2 id="education">Education</h2>
+    <div class="table-wrap">
+    <table>
+      <caption>My academic qualifications</caption>
+      <thead>
+        <tr><th>Year</th><th>Qualification</th><th>Institution</th><th>Result</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>2011&ndash;2015</td><td>SPM</td><td>Sekolah Menengah Kebangsaan Seri Tasik</td><td>Excellent</td></tr>
+        <tr><td>2016&ndash;2020</td><td>Diploma in Office Management &amp; Technology</td><td>UiTM</td><td>CGPA 3.50</td></tr>
+        <tr><td>2025&ndash;Present</td><td>Bachelor of Information Science (Honours) in Information Systems Management</td><td>UiTM</td><td>In progress</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p><strong>Relevant coursework:</strong> Database Management Systems, Information Systems Analysis, Operational Data Automation.</p>
+    </section>
+
+    <section>
+    <h2 id="experience">Working Experience</h2>
+    <div class="table-wrap">
+    <table>
+      <caption>My work history (newest first)</caption>
+      <thead>
+        <tr><th>Period</th><th>Position</th><th>Company</th><th>What I did</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Feb 2024 &ndash; Jun 2026</td><td>Junior Executive, Admin (Support &amp; Planning Team)</td><td>Cuckoo International (MAL) Berhad</td><td><ul><li>Analysed operational data for digitalisation and workflow improvements</li><li>Prepared business reports, proposal papers and data trend summaries for senior management</li><li>Maintained departmental records and logistics information to keep inventory accurate</li></ul></td></tr>
+        <tr><td>Aug 2022 &ndash; Jul 2023</td><td>Admin Operations Executive</td><td>Qoala Malaysia</td><td><ul><li>Handled support requests through ticketing workflows and followed up until they were resolved</li><li>Maintained customer records, quotations and policy documents</li><li>Answered customer enquiries and complaints</li></ul></td></tr>
+        <tr><td>Feb 2022 &ndash; Aug 2022</td><td>Insurance Admin &amp; Operations Specialist</td><td>Bjak MY</td><td><ul><li>Coordinated work between departments for technical operations</li><li>Processed and checked insurance policies for accuracy and compliance</li></ul></td></tr>
+      </tbody>
+      <tfoot>
+        <!-- colspan makes this cell stretch across all 4 columns -->
+        <tr><td colspan="4">Total experience: 3 positions</td></tr>
+      </tfoot>
+    </table>
+    </div>
+    </section>
+
+    <section>
+    <h2 id="skills">Skills</h2>
+    <div class="table-wrap">
+    <table class="skills-table">
+      <caption>My skill levels</caption>
+      <thead>
+        <!-- rowspan and colspan used to merge header cells -->
+        <tr><th rowspan="2">Skill</th><th colspan="3">Level</th></tr>
+        <tr><th>Beginner</th><th>Intermediate</th><th>Advanced</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>HTML5 / CSS3</td><td></td><td>&#10003;</td><td></td></tr>
+        <tr><td>Microsoft Excel</td><td></td><td></td><td>&#10003;</td></tr>
+        <tr><td>SQL</td><td></td><td>&#10003;</td><td></td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <h3>Technical skills by area</h3>
+    <dl>
+      <dt>Data operations</dt>
+      <dd>Data management, record maintenance, inventory reporting, data cleaning</dd>
+      <dt>Reporting &amp; automation</dt>
+      <dd>Advanced Microsoft Excel, Power Query, SQL, dashboards, trend summaries</dd>
+      <dt>Systems &amp; databases</dt>
+      <dd>Microsoft Access, database design, ERP and inventory software, ticketing management</dd>
+      <dt>Operational support</dt>
+      <dd>Workflow coordination, process improvement, logistics support, documentation, teamwork across departments</dd>
+    </dl>
+    </section>
+
+    <section>
+    <h2 id="certs">Certifications</h2>
+    <ol>
+      <li><strong>Microsoft Excel (Advanced)</strong> - Human Capital Management &amp; Consulting, May 2024</li>
+      <li><strong>ISO 9001:2015 Internal Audit Training</strong> - NakTraining, May 2025</li>
+      <li><strong>SQL for Data Analysis</strong> - Simplilearn, August 2025</li>
+    </ol>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>&copy; 2026 Muhammad Zamzam Bin Alias. All rights reserved.</p>
+    <p>Best viewed using Google Chrome, Firefox or Microsoft Edge at 1366 x 768 resolution.</p>
+    <p>Last updated: 6 December 2026</p>
+    <!-- anchor link: jumps back to the element with id="top" -->
+    <p><a href="#top">Back to top</a></p>
+  </footer>
+
+</div>
+<!-- end of wrapper -->
+
+</body>
+</html>

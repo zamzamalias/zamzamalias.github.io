@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<!-- IMS458 Assignment 1 - Personal Website - Muhammad Zamzam Bin Alias -->
+<html lang="en">
+<head>
+  <!-- meta tags: tell the browser the character set, page size and what the page is about -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal website of Muhammad Zamzam Bin Alias - Home">
+  <meta name="author" content="Muhammad Zamzam Bin Alias">
+  <meta name="keywords" content="portfolio, biography, UiTM, information management, data operations, Excel, SQL">
+  <meta name="theme-color" content="#9caf88">
+  <title>Home - Zamzam Alias</title>
+    <!-- link to the external CSS file -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- skip link: lets keyboard users jump straight to the content -->
+<a class="skip-link" href="#content">Skip to main content</a>
+
+<div id="wrapper">
+
+  <!-- ===== HEADER: banner image ===== -->
+  <header id="top">
+    <img src="images/header.jpg" width="1400" height="300" alt="Banner with the name Muhammad Zamzam Bin Alias - My Personal Portfolio Website">
+  </header>
+
+  <!-- ===== NAVIGATION: same links on every page + announcement ===== -->
+  <nav aria-label="Main menu">
+    <p class="announcement">Welcome to my website! Please take a look around.</p>
+    <ul>
+      <li><a href="index.html" class="current" aria-current="page">Home</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="interests.html">Interests &amp; Media</a></li>
+      <li><a href="aboutme.html">About Me</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main id="content">
+    <!-- article = a self-contained piece of content -->
+    <article>
+    <h1>Welcome to My Website</h1>
+
+    <!-- profile picture floated to the right so the text wraps around it -->
+    <img src="images/me.jpg" alt="Photo of Muhammad Zamzam Bin Alias" class="photo-right">
+
+    <p>Hello! My name is <strong>Muhammad Zamzam Bin Alias</strong>, but you can call me <em>Zamzam</em>. I am based in Kuala Lumpur and I am studying for a Bachelor of Information Science (Honours) in Information Systems Management at UiTM.</p>
+
+    <p>I have more than four years of experience in administration and operations. Most recently I worked as a Junior Executive, Admin at Cuckoo International (MAL) Berhad (February 2024 &ndash; June 2026). There I analysed operational data, prepared reports for senior management and kept inventory and logistics records accurate.</p>
+
+    <p>I use <strong>Advanced Excel, Power Query, SQL and Microsoft Access</strong> to keep data clean and to make reporting faster. I built this website for my IMS458 assignment to share my background with employers and lecturers.</p>
+
+    <!-- quick facts: all numbers come from the Education and Portfolio pages -->
+    <ul class="stats">
+      <li><strong>4+</strong><span>years in admin &amp; operations</span></li>
+      <li><strong>3</strong><span>positions held</span></li>
+      <li><strong>3</strong><span>certifications</span></li>
+      <li><strong>3</strong><span>portfolio projects</span></li>
+    </ul>
+    </article>
+
+    <section>
+    <h2>What You Can Find Here</h2>
+    <ul class="link-grid">
+      <li><a href="education.html">Education</a><br>My studies, work experience, skills and certifications</li>
+      <li><a href="portfolio.html">Portfolio</a><br>My projects</li>
+      <li><a href="interests.html">Interests &amp; Media</a><br>My interests, hobbies and video</li>
+      <li><a href="aboutme.html">About Me</a><br>My student details</li>
+      <li><a href="contact.html">Contact</a><br>Send me a message</li>
+    </ul>
+    </section>
+
+    <!-- aside = extra information that is not the main content -->
+    <aside>
+    <h2>My Career Goal</h2>
+    <blockquote>
+      &ldquo;I want to work in a data operations role where reliable data, clear reporting and efficient processes make the whole team's work easier.&rdquo;
+      <span class="by">&ndash; Zamzam</span>
+    </blockquote>
+    <hr>
+    <p class="note">Useful links: <a href="https://www.w3schools.com/html/html_forms.asp" target="_blank" rel="noopener">w3schools</a></p>
+    </aside>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>&copy; 2026 Muhammad Zamzam Bin Alias. All rights reserved.</p>
+    <p>Best viewed using Google Chrome, Firefox or Microsoft Edge at 1366 x 768 resolution.</p>
+    <p>Last updated: 6 December 2026</p>
+    <!-- anchor link: jumps back to the element with id="top" -->
+    <p><a href="#top">Back to top</a></p>
+  </footer>
+
+</div>
+<!-- end of wrapper -->
+
+</body>
+</html>
